@@ -9,14 +9,14 @@ A fast and efficient Sudoku solver built in Rust using recursive backtracking. I
 The solver accepts a Sudoku puzzle as a string of 81 characters, using `.` or `0` for empty cells. Here's an example:
 
 [..3.2.6..
- 9..3.5..1
- ..18.64..
- ..81.29..
- 7.......8
- ..67.82..
- ..26.95..
- 8..2.3..9
- ..5.1.3..]
+9..3.5..1
+..18.64..
+..81.29..
+7.......8
+..67.82..
+..26.95..
+8..2.3..9
+..5.1.3..]
 
 🚀 Getting Started
 🔧 Requirements
